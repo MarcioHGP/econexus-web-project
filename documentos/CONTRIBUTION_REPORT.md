@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 23/11/2026 07:10
+**Última atualização:** 30/11/2026 07:45
 
 ---
 
@@ -14,13 +14,15 @@
 | Rafael Felipe             |         4 |       249 |         2 |          4 |              2 |               1 |
 | Srmarlongs                |        14 |      1575 |        11 |         13 |             10 |               2 |
 | Tainara-Carvalho          |        35 |       825 |       278 |          9 |             31 |               2 |
-| github-actions[bot]       |       160 |       908 |       812 |          3 |            160 |               1 |
+| github-actions[bot]       |       161 |       912 |       816 |          3 |            161 |               1 |
 | github-classroom[bot]     |         1 |       774 |         0 |         19 |              1 |               3 |
 | marciohgpdev              |         1 |         5 |         5 |          1 |              1 |               1 |
 | marianadotmelo            |        35 |       835 |       446 |         14 |             20 |               3 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
+
+**2026-11-16**: github-actions[bot]: 1
 
 **2026-11-09**: github-actions[bot]: 1
 
@@ -65,8 +67,6 @@
 **2026-06-22**: github-actions[bot]: 1
 
 **2026-06-15**: Bernardo Do Valle Pereira: 5, Márcio Henrique Paixão: 1, Tainara-Carvalho: 5, github-actions[bot]: 6
-
-**2026-06-08**: github-actions[bot]: 1
 
 
 
